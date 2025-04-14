@@ -289,7 +289,7 @@ ___
 
 ## 👨🏻‍💻 Pratique
 
-![Image](./resources/01-paginate.gif)
+![Image](https://raw.githubusercontent.com/seeren-training/PHP-Elastic/refs/heads/master/wiki/resources/01-paginate.gif)
 
 - Utiliser l'input de recherche pour effectuer une recherche dans les données indexées.
 - Le résultat affiché à l'utilisateur doit contenir des informations qui ne sont pas indexées.
