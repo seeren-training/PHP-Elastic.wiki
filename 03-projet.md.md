@@ -46,7 +46,7 @@ Pour seeder les données, vous pouvez utiliser la commande suivante:
 composer migrate
 ```
 
-![MCD](./resources/migrate.png)
+![MCD](https://raw.githubusercontent.com/seeren-training/PHP-Elastic/refs/heads/master/wiki/resources/migrate.png)
 
 ___
 
