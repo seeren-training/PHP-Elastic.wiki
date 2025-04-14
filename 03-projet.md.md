@@ -10,7 +10,7 @@ ___
 
 Pour aller plus loins et manipuler les données nous allons utiliser le MCD suivant.
 
-![MCD](./resources/mcd.png)
+![MCD](https://raw.githubusercontent.com/seeren-training/PHP-Elastic/refs/heads/master/wiki/resources/mcd.png)
 
 Pour pouvoir manipuler le schema de données nous utiliserons [Doctrine](https://www.doctrine-project.org/) et les entitées situées dans le dossier `src/Entity/` simplifié avec les commandes suivantes:
 
