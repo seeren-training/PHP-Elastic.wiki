@@ -240,7 +240,7 @@ ___
 
 ## 📑 Pratique
 
-![Image](./resources/03-filter.gif)
+![Image](https://raw.githubusercontent.com/seeren-training/PHP-Elastic/refs/heads/master/wiki/resources/03-filter.gif)
 
 
 - Afficher un menu de filtre avec:
