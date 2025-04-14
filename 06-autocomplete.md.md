@@ -236,6 +236,6 @@ Une combinaison de ce que nous avons observé assez simple peut être:
 
 ## 📑 Pratique
 
-![Image](./resources/02-search.gif)
+![Image](https://raw.githubusercontent.com/seeren-training/PHP-Elastic/refs/heads/master/wiki/resources/02-search.gif)
 
 - Utiliser une combinaison de ces queries pour proposer une UX optimale d'autocompletion pour la barre de recherche.
